@@ -2,3 +2,5 @@
 
 Fastapi, ollama, Langchain
 -->
+
+### Simple AI Powered Law App Powered By Ollama
